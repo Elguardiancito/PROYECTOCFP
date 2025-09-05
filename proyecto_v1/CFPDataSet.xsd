@@ -1,0 +1,475 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="CFPDataSet" targetNamespace="http://tempuri.org/CFPDataSet.xsd" xmlns:mstns="http://tempuri.org/CFPDataSet.xsd" xmlns="http://tempuri.org/CFPDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="CFPConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="CFPConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.proyecto_v1.Properties.Settings.GlobalReference.Default.CFPConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="AlumnosTableAdapter" GeneratorDataComponentClassName="AlumnosTableAdapter" Name="Alumnos" UserDataComponentName="AlumnosTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="CFPConnectionString (Settings)" DbObjectName="CFP.dbo.Alumnos" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [dbo].[Alumnos] WHERE (([CUI] = @Original_CUI) AND ((@IsNull_Nombre = 1 AND [Nombre] IS NULL) OR ([Nombre] = @Original_Nombre)) AND ((@IsNull_Edad = 1 AND [Edad] IS NULL) OR ([Edad] = @Original_Edad)) AND ((@IsNull_Genero = 1 AND [Genero] IS NULL) OR ([Genero] = @Original_Genero)) AND ((@IsNull_Telefono = 1 AND [Telefono] IS NULL) OR ([Telefono] = @Original_Telefono)) AND ((@IsNull_Telefono_familiar = 1 AND [Telefono_familiar] IS NULL) OR ([Telefono_familiar] = @Original_Telefono_familiar)) AND ((@IsNull_NIT = 1 AND [NIT] IS NULL) OR ([NIT] = @Original_NIT)) AND ((@IsNull_Correo = 1 AND [Correo] IS NULL) OR ([Correo] = @Original_Correo)) AND ((@IsNull_Direccion = 1 AND [Direccion] IS NULL) OR ([Direccion] = @Original_Direccion)) AND ((@IsNull_Curso = 1 AND [Curso] IS NULL) OR ([Curso] = @Original_Curso)) AND ((@IsNull_Taller = 1 AND [Taller] IS NULL) OR ([Taller] = @Original_Taller)) AND ((@IsNull_Jornada = 1 AND [Jornada] IS NULL) OR ([Jornada] = @Original_Jornada)) AND ((@IsNull_Estudia_ademas_de_estar_en_el_CFP = 1 AND [Estudia_ademas_de_estar_en_el_CFP] IS NULL) OR ([Estudia_ademas_de_estar_en_el_CFP] = @Original_Estudia_ademas_de_estar_en_el_CFP)) AND ((@IsNull_Nivel_de_estudio = 1 AND [Nivel_de_estudio] IS NULL) OR ([Nivel_de_estudio] = @Original_Nivel_de_estudio)) AND ((@IsNull_Porque_decidio_escoger_una_carrera_tecnica = 1 AND [Porque_decidio_escoger_una_carrera_tecnica] IS NULL) OR ([Porque_decidio_escoger_una_carrera_tecnica] = @Original_Porque_decidio_escoger_una_carrera_tecnica)) AND ((@IsNull_Continuara_estudios_formales = 1 AND [Continuara_estudios_formales] IS NULL) OR ([Continuara_estudios_formales] = @Original_Continuara_estudios_formales)) AND ((@IsNull_Dificultades_para_estudios_formales = 1 AND [Dificultades_para_estudios_formales] IS NULL) OR ([Dificultades_para_estudios_formales] = @Original_Dificultades_para_estudios_formales)) AND ((@IsNull_Vehiculos_que_sabe_conducir = 1 AND [Vehiculos_que_sabe_conducir] IS NULL) OR ([Vehiculos_que_sabe_conducir] = @Original_Vehiculos_que_sabe_conducir)) AND ((@IsNull_Idiomas = 1 AND [Idiomas] IS NULL) OR ([Idiomas] = @Original_Idiomas)) AND ((@IsNull_Con_quien_vive = 1 AND [Con_quien_vive] IS NULL) OR ([Con_quien_vive] = @Original_Con_quien_vive)) AND ((@IsNull_Personas_que_dependen_de_el_o_ella = 1 AND [Personas_que_dependen_de_el_o_ella] IS NULL) OR ([Personas_que_dependen_de_el_o_ella] = @Original_Personas_que_dependen_de_el_o_ella)) AND ((@IsNull_Vivienda = 1 AND [Vivienda] IS NULL) OR ([Vivienda] = @Original_Vivienda)) AND ((@IsNull_Vehiculos_propios = 1 AND [Vehiculos_propios] IS NULL) OR ([Vehiculos_propios] = @Original_Vehiculos_propios)) AND ((@IsNull_Licencia_de_conducir = 1 AND [Licencia_de_conducir] IS NULL) OR ([Licencia_de_conducir] = @Original_Licencia_de_conducir)) AND ((@IsNull_Trabaja = 1 AND [Trabaja] IS NULL) OR ([Trabaja] = @Original_Trabaja)) AND ((@IsNull_Trabajo = 1 AND [Trabajo] IS NULL) OR ([Trabajo] = @Original_Trabajo)) AND ((@IsNull_Salario = 1 AND [Salario] IS NULL) OR ([Salario] = @Original_Salario)) AND ((@IsNull_Beneficios = 1 AND [Beneficios] IS NULL) OR ([Beneficios] = @Original_Beneficios)) AND ((@IsNull_Le_gustaria_cambiar_de_trabajo = 1 AND [Le_gustaria_cambiar_de_trabajo] IS NULL) OR ([Le_gustaria_cambiar_de_trabajo] = @Original_Le_gustaria_cambiar_de_trabajo)) AND ((@IsNull_Comentario_sobre_el_CFP = 1 AND [Comentario_sobre_el_CFP] IS NULL) OR ([Comentario_sobre_el_CFP] = @Original_Comentario_sobre_el_CFP)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="@Original_CUI" Precision="18" ProviderType="Decimal" Scale="0" Size="0" SourceColumn="CUI" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Nombre" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Nombre" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Nombre" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nombre" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Edad" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Edad" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Edad" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Edad" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Genero" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Genero" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Genero" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Genero" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Telefono" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Telefono" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Telefono" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Telefono_familiar" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Telefono_familiar" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Telefono_familiar" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono_familiar" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_NIT" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="NIT" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_NIT" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="NIT" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Correo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Correo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Correo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Correo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Direccion" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Direccion" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Direccion" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Direccion" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Curso" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Curso" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Curso" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Curso" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Taller" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Taller" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Taller" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Taller" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Jornada" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Jornada" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Jornada" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Jornada" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Estudia_ademas_de_estar_en_el_CFP" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Estudia_ademas_de_estar_en_el_CFP" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Estudia_ademas_de_estar_en_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Estudia_ademas_de_estar_en_el_CFP" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Nivel_de_estudio" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Nivel_de_estudio" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Nivel_de_estudio" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nivel_de_estudio" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Porque_decidio_escoger_una_carrera_tecnica" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Porque_decidio_escoger_una_carrera_tecnica" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Porque_decidio_escoger_una_carrera_tecnica" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Porque_decidio_escoger_una_carrera_tecnica" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Continuara_estudios_formales" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Continuara_estudios_formales" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Continuara_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Continuara_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Dificultades_para_estudios_formales" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Dificultades_para_estudios_formales" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Dificultades_para_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Dificultades_para_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Vehiculos_que_sabe_conducir" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Vehiculos_que_sabe_conducir" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Vehiculos_que_sabe_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_que_sabe_conducir" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Idiomas" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Idiomas" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Idiomas" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Idiomas" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Con_quien_vive" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Con_quien_vive" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Con_quien_vive" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Con_quien_vive" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Personas_que_dependen_de_el_o_ella" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Personas_que_dependen_de_el_o_ella" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Personas_que_dependen_de_el_o_ella" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Personas_que_dependen_de_el_o_ella" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Vivienda" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Vivienda" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Vivienda" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vivienda" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Vehiculos_propios" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Vehiculos_propios" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Vehiculos_propios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_propios" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Licencia_de_conducir" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Licencia_de_conducir" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Licencia_de_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Licencia_de_conducir" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Trabaja" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Trabaja" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Trabaja" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabaja" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Trabajo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Trabajo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabajo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Salario" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Salario" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Salario" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Salario" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Beneficios" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Beneficios" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Beneficios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Beneficios" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Le_gustaria_cambiar_de_trabajo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Le_gustaria_cambiar_de_trabajo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Le_gustaria_cambiar_de_trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Le_gustaria_cambiar_de_trabajo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Comentario_sobre_el_CFP" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Comentario_sobre_el_CFP" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Comentario_sobre_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Comentario_sobre_el_CFP" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [dbo].[Alumnos] ([CUI], [Nombre], [Edad], [Genero], [Telefono], [Telefono_familiar], [NIT], [Correo], [Direccion], [Curso], [Taller], [Jornada], [Estudia_ademas_de_estar_en_el_CFP], [Nivel_de_estudio], [Porque_decidio_escoger_una_carrera_tecnica], [Continuara_estudios_formales], [Dificultades_para_estudios_formales], [Vehiculos_que_sabe_conducir], [Idiomas], [Con_quien_vive], [Personas_que_dependen_de_el_o_ella], [Vivienda], [Vehiculos_propios], [Licencia_de_conducir], [Trabaja], [Trabajo], [Salario], [Beneficios], [Le_gustaria_cambiar_de_trabajo], [Comentario_sobre_el_CFP]) VALUES (@CUI, @Nombre, @Edad, @Genero, @Telefono, @Telefono_familiar, @NIT, @Correo, @Direccion, @Curso, @Taller, @Jornada, @Estudia_ademas_de_estar_en_el_CFP, @Nivel_de_estudio, @Porque_decidio_escoger_una_carrera_tecnica, @Continuara_estudios_formales, @Dificultades_para_estudios_formales, @Vehiculos_que_sabe_conducir, @Idiomas, @Con_quien_vive, @Personas_que_dependen_de_el_o_ella, @Vivienda, @Vehiculos_propios, @Licencia_de_conducir, @Trabaja, @Trabajo, @Salario, @Beneficios, @Le_gustaria_cambiar_de_trabajo, @Comentario_sobre_el_CFP);
+SELECT CUI, Nombre, Edad, Genero, Telefono, Telefono_familiar, NIT, Correo, Direccion, Curso, Taller, Jornada, Estudia_ademas_de_estar_en_el_CFP, Nivel_de_estudio, Porque_decidio_escoger_una_carrera_tecnica, Continuara_estudios_formales, Dificultades_para_estudios_formales, Vehiculos_que_sabe_conducir, Idiomas, Con_quien_vive, Personas_que_dependen_de_el_o_ella, Vivienda, Vehiculos_propios, Licencia_de_conducir, Trabaja, Trabajo, Salario, Beneficios, Le_gustaria_cambiar_de_trabajo, Comentario_sobre_el_CFP FROM Alumnos WHERE (CUI = @CUI)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="@CUI" Precision="18" ProviderType="Decimal" Scale="0" Size="0" SourceColumn="CUI" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Nombre" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nombre" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Edad" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Edad" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Genero" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Genero" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Telefono" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Telefono_familiar" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono_familiar" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@NIT" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="NIT" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Correo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Correo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Direccion" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Direccion" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Curso" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Curso" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Taller" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Taller" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Jornada" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Jornada" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Estudia_ademas_de_estar_en_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Estudia_ademas_de_estar_en_el_CFP" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Nivel_de_estudio" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nivel_de_estudio" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Porque_decidio_escoger_una_carrera_tecnica" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Porque_decidio_escoger_una_carrera_tecnica" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Continuara_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Continuara_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Dificultades_para_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Dificultades_para_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Vehiculos_que_sabe_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_que_sabe_conducir" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Idiomas" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Idiomas" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Con_quien_vive" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Con_quien_vive" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Personas_que_dependen_de_el_o_ella" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Personas_que_dependen_de_el_o_ella" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Vivienda" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vivienda" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Vehiculos_propios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_propios" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Licencia_de_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Licencia_de_conducir" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Trabaja" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabaja" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabajo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Salario" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Salario" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Beneficios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Beneficios" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Le_gustaria_cambiar_de_trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Le_gustaria_cambiar_de_trabajo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Comentario_sobre_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Comentario_sobre_el_CFP" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT CUI, Nombre, Edad, Genero, Telefono, Telefono_familiar, NIT, Correo, Direccion, Curso, Taller, Jornada, Estudia_ademas_de_estar_en_el_CFP, Nivel_de_estudio, Porque_decidio_escoger_una_carrera_tecnica, Continuara_estudios_formales, Dificultades_para_estudios_formales, Vehiculos_que_sabe_conducir, Idiomas, Con_quien_vive, Personas_que_dependen_de_el_o_ella, Vivienda, Vehiculos_propios, Licencia_de_conducir, Trabaja, Trabajo, Salario, Beneficios, Le_gustaria_cambiar_de_trabajo, Comentario_sobre_el_CFP FROM dbo.Alumnos</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [dbo].[Alumnos] SET [CUI] = @CUI, [Nombre] = @Nombre, [Edad] = @Edad, [Genero] = @Genero, [Telefono] = @Telefono, [Telefono_familiar] = @Telefono_familiar, [NIT] = @NIT, [Correo] = @Correo, [Direccion] = @Direccion, [Curso] = @Curso, [Taller] = @Taller, [Jornada] = @Jornada, [Estudia_ademas_de_estar_en_el_CFP] = @Estudia_ademas_de_estar_en_el_CFP, [Nivel_de_estudio] = @Nivel_de_estudio, [Porque_decidio_escoger_una_carrera_tecnica] = @Porque_decidio_escoger_una_carrera_tecnica, [Continuara_estudios_formales] = @Continuara_estudios_formales, [Dificultades_para_estudios_formales] = @Dificultades_para_estudios_formales, [Vehiculos_que_sabe_conducir] = @Vehiculos_que_sabe_conducir, [Idiomas] = @Idiomas, [Con_quien_vive] = @Con_quien_vive, [Personas_que_dependen_de_el_o_ella] = @Personas_que_dependen_de_el_o_ella, [Vivienda] = @Vivienda, [Vehiculos_propios] = @Vehiculos_propios, [Licencia_de_conducir] = @Licencia_de_conducir, [Trabaja] = @Trabaja, [Trabajo] = @Trabajo, [Salario] = @Salario, [Beneficios] = @Beneficios, [Le_gustaria_cambiar_de_trabajo] = @Le_gustaria_cambiar_de_trabajo, [Comentario_sobre_el_CFP] = @Comentario_sobre_el_CFP WHERE (([CUI] = @Original_CUI) AND ((@IsNull_Nombre = 1 AND [Nombre] IS NULL) OR ([Nombre] = @Original_Nombre)) AND ((@IsNull_Edad = 1 AND [Edad] IS NULL) OR ([Edad] = @Original_Edad)) AND ((@IsNull_Genero = 1 AND [Genero] IS NULL) OR ([Genero] = @Original_Genero)) AND ((@IsNull_Telefono = 1 AND [Telefono] IS NULL) OR ([Telefono] = @Original_Telefono)) AND ((@IsNull_Telefono_familiar = 1 AND [Telefono_familiar] IS NULL) OR ([Telefono_familiar] = @Original_Telefono_familiar)) AND ((@IsNull_NIT = 1 AND [NIT] IS NULL) OR ([NIT] = @Original_NIT)) AND ((@IsNull_Correo = 1 AND [Correo] IS NULL) OR ([Correo] = @Original_Correo)) AND ((@IsNull_Direccion = 1 AND [Direccion] IS NULL) OR ([Direccion] = @Original_Direccion)) AND ((@IsNull_Curso = 1 AND [Curso] IS NULL) OR ([Curso] = @Original_Curso)) AND ((@IsNull_Taller = 1 AND [Taller] IS NULL) OR ([Taller] = @Original_Taller)) AND ((@IsNull_Jornada = 1 AND [Jornada] IS NULL) OR ([Jornada] = @Original_Jornada)) AND ((@IsNull_Estudia_ademas_de_estar_en_el_CFP = 1 AND [Estudia_ademas_de_estar_en_el_CFP] IS NULL) OR ([Estudia_ademas_de_estar_en_el_CFP] = @Original_Estudia_ademas_de_estar_en_el_CFP)) AND ((@IsNull_Nivel_de_estudio = 1 AND [Nivel_de_estudio] IS NULL) OR ([Nivel_de_estudio] = @Original_Nivel_de_estudio)) AND ((@IsNull_Porque_decidio_escoger_una_carrera_tecnica = 1 AND [Porque_decidio_escoger_una_carrera_tecnica] IS NULL) OR ([Porque_decidio_escoger_una_carrera_tecnica] = @Original_Porque_decidio_escoger_una_carrera_tecnica)) AND ((@IsNull_Continuara_estudios_formales = 1 AND [Continuara_estudios_formales] IS NULL) OR ([Continuara_estudios_formales] = @Original_Continuara_estudios_formales)) AND ((@IsNull_Dificultades_para_estudios_formales = 1 AND [Dificultades_para_estudios_formales] IS NULL) OR ([Dificultades_para_estudios_formales] = @Original_Dificultades_para_estudios_formales)) AND ((@IsNull_Vehiculos_que_sabe_conducir = 1 AND [Vehiculos_que_sabe_conducir] IS NULL) OR ([Vehiculos_que_sabe_conducir] = @Original_Vehiculos_que_sabe_conducir)) AND ((@IsNull_Idiomas = 1 AND [Idiomas] IS NULL) OR ([Idiomas] = @Original_Idiomas)) AND ((@IsNull_Con_quien_vive = 1 AND [Con_quien_vive] IS NULL) OR ([Con_quien_vive] = @Original_Con_quien_vive)) AND ((@IsNull_Personas_que_dependen_de_el_o_ella = 1 AND [Personas_que_dependen_de_el_o_ella] IS NULL) OR ([Personas_que_dependen_de_el_o_ella] = @Original_Personas_que_dependen_de_el_o_ella)) AND ((@IsNull_Vivienda = 1 AND [Vivienda] IS NULL) OR ([Vivienda] = @Original_Vivienda)) AND ((@IsNull_Vehiculos_propios = 1 AND [Vehiculos_propios] IS NULL) OR ([Vehiculos_propios] = @Original_Vehiculos_propios)) AND ((@IsNull_Licencia_de_conducir = 1 AND [Licencia_de_conducir] IS NULL) OR ([Licencia_de_conducir] = @Original_Licencia_de_conducir)) AND ((@IsNull_Trabaja = 1 AND [Trabaja] IS NULL) OR ([Trabaja] = @Original_Trabaja)) AND ((@IsNull_Trabajo = 1 AND [Trabajo] IS NULL) OR ([Trabajo] = @Original_Trabajo)) AND ((@IsNull_Salario = 1 AND [Salario] IS NULL) OR ([Salario] = @Original_Salario)) AND ((@IsNull_Beneficios = 1 AND [Beneficios] IS NULL) OR ([Beneficios] = @Original_Beneficios)) AND ((@IsNull_Le_gustaria_cambiar_de_trabajo = 1 AND [Le_gustaria_cambiar_de_trabajo] IS NULL) OR ([Le_gustaria_cambiar_de_trabajo] = @Original_Le_gustaria_cambiar_de_trabajo)) AND ((@IsNull_Comentario_sobre_el_CFP = 1 AND [Comentario_sobre_el_CFP] IS NULL) OR ([Comentario_sobre_el_CFP] = @Original_Comentario_sobre_el_CFP)));
+SELECT CUI, Nombre, Edad, Genero, Telefono, Telefono_familiar, NIT, Correo, Direccion, Curso, Taller, Jornada, Estudia_ademas_de_estar_en_el_CFP, Nivel_de_estudio, Porque_decidio_escoger_una_carrera_tecnica, Continuara_estudios_formales, Dificultades_para_estudios_formales, Vehiculos_que_sabe_conducir, Idiomas, Con_quien_vive, Personas_que_dependen_de_el_o_ella, Vivienda, Vehiculos_propios, Licencia_de_conducir, Trabaja, Trabajo, Salario, Beneficios, Le_gustaria_cambiar_de_trabajo, Comentario_sobre_el_CFP FROM Alumnos WHERE (CUI = @CUI)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="@CUI" Precision="18" ProviderType="Decimal" Scale="0" Size="0" SourceColumn="CUI" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Nombre" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nombre" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Edad" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Edad" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Genero" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Genero" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Telefono" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Telefono_familiar" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono_familiar" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@NIT" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="NIT" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Correo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Correo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Direccion" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Direccion" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Curso" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Curso" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Taller" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Taller" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Jornada" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Jornada" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Estudia_ademas_de_estar_en_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Estudia_ademas_de_estar_en_el_CFP" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Nivel_de_estudio" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nivel_de_estudio" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Porque_decidio_escoger_una_carrera_tecnica" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Porque_decidio_escoger_una_carrera_tecnica" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Continuara_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Continuara_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Dificultades_para_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Dificultades_para_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Vehiculos_que_sabe_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_que_sabe_conducir" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Idiomas" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Idiomas" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Con_quien_vive" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Con_quien_vive" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Personas_que_dependen_de_el_o_ella" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Personas_que_dependen_de_el_o_ella" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Vivienda" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vivienda" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Vehiculos_propios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_propios" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Licencia_de_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Licencia_de_conducir" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Trabaja" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabaja" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabajo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Salario" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Salario" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Beneficios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Beneficios" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Le_gustaria_cambiar_de_trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Le_gustaria_cambiar_de_trabajo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Comentario_sobre_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Comentario_sobre_el_CFP" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="@Original_CUI" Precision="18" ProviderType="Decimal" Scale="0" Size="0" SourceColumn="CUI" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Nombre" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Nombre" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Nombre" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nombre" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Edad" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Edad" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Edad" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Edad" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Genero" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Genero" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Genero" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Genero" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Telefono" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Telefono" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Telefono" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Telefono_familiar" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Telefono_familiar" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Telefono_familiar" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Telefono_familiar" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_NIT" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="NIT" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_NIT" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="NIT" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Correo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Correo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Correo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Correo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Direccion" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Direccion" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Direccion" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Direccion" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Curso" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Curso" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Curso" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Curso" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Taller" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Taller" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Taller" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Taller" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Jornada" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Jornada" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Jornada" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Jornada" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Estudia_ademas_de_estar_en_el_CFP" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Estudia_ademas_de_estar_en_el_CFP" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Estudia_ademas_de_estar_en_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Estudia_ademas_de_estar_en_el_CFP" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Nivel_de_estudio" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Nivel_de_estudio" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Nivel_de_estudio" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Nivel_de_estudio" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Porque_decidio_escoger_una_carrera_tecnica" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Porque_decidio_escoger_una_carrera_tecnica" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Porque_decidio_escoger_una_carrera_tecnica" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Porque_decidio_escoger_una_carrera_tecnica" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Continuara_estudios_formales" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Continuara_estudios_formales" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Continuara_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Continuara_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Dificultades_para_estudios_formales" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Dificultades_para_estudios_formales" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Dificultades_para_estudios_formales" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Dificultades_para_estudios_formales" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Vehiculos_que_sabe_conducir" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Vehiculos_que_sabe_conducir" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Vehiculos_que_sabe_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_que_sabe_conducir" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Idiomas" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Idiomas" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Idiomas" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Idiomas" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Con_quien_vive" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Con_quien_vive" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Con_quien_vive" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Con_quien_vive" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Personas_que_dependen_de_el_o_ella" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Personas_que_dependen_de_el_o_ella" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Personas_que_dependen_de_el_o_ella" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Personas_que_dependen_de_el_o_ella" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Vivienda" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Vivienda" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Vivienda" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vivienda" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Vehiculos_propios" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Vehiculos_propios" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Vehiculos_propios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Vehiculos_propios" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Licencia_de_conducir" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Licencia_de_conducir" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Licencia_de_conducir" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Licencia_de_conducir" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Trabaja" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Trabaja" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Trabaja" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabaja" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Trabajo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Trabajo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Trabajo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Salario" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Salario" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Salario" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Salario" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Beneficios" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Beneficios" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Beneficios" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Beneficios" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Le_gustaria_cambiar_de_trabajo" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Le_gustaria_cambiar_de_trabajo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Le_gustaria_cambiar_de_trabajo" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Le_gustaria_cambiar_de_trabajo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Comentario_sobre_el_CFP" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Comentario_sobre_el_CFP" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_Comentario_sobre_el_CFP" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="Comentario_sobre_el_CFP" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="CUI" DataSetColumn="CUI" />
+              <Mapping SourceColumn="Nombre" DataSetColumn="Nombre" />
+              <Mapping SourceColumn="Edad" DataSetColumn="Edad" />
+              <Mapping SourceColumn="Genero" DataSetColumn="Genero" />
+              <Mapping SourceColumn="Telefono" DataSetColumn="Telefono" />
+              <Mapping SourceColumn="Telefono_familiar" DataSetColumn="Telefono_familiar" />
+              <Mapping SourceColumn="NIT" DataSetColumn="NIT" />
+              <Mapping SourceColumn="Correo" DataSetColumn="Correo" />
+              <Mapping SourceColumn="Direccion" DataSetColumn="Direccion" />
+              <Mapping SourceColumn="Curso" DataSetColumn="Curso" />
+              <Mapping SourceColumn="Taller" DataSetColumn="Taller" />
+              <Mapping SourceColumn="Jornada" DataSetColumn="Jornada" />
+              <Mapping SourceColumn="Estudia_ademas_de_estar_en_el_CFP" DataSetColumn="Estudia_ademas_de_estar_en_el_CFP" />
+              <Mapping SourceColumn="Nivel_de_estudio" DataSetColumn="Nivel_de_estudio" />
+              <Mapping SourceColumn="Porque_decidio_escoger_una_carrera_tecnica" DataSetColumn="Porque_decidio_escoger_una_carrera_tecnica" />
+              <Mapping SourceColumn="Continuara_estudios_formales" DataSetColumn="Continuara_estudios_formales" />
+              <Mapping SourceColumn="Dificultades_para_estudios_formales" DataSetColumn="Dificultades_para_estudios_formales" />
+              <Mapping SourceColumn="Vehiculos_que_sabe_conducir" DataSetColumn="Vehiculos_que_sabe_conducir" />
+              <Mapping SourceColumn="Idiomas" DataSetColumn="Idiomas" />
+              <Mapping SourceColumn="Con_quien_vive" DataSetColumn="Con_quien_vive" />
+              <Mapping SourceColumn="Personas_que_dependen_de_el_o_ella" DataSetColumn="Personas_que_dependen_de_el_o_ella" />
+              <Mapping SourceColumn="Vivienda" DataSetColumn="Vivienda" />
+              <Mapping SourceColumn="Vehiculos_propios" DataSetColumn="Vehiculos_propios" />
+              <Mapping SourceColumn="Licencia_de_conducir" DataSetColumn="Licencia_de_conducir" />
+              <Mapping SourceColumn="Trabaja" DataSetColumn="Trabaja" />
+              <Mapping SourceColumn="Trabajo" DataSetColumn="Trabajo" />
+              <Mapping SourceColumn="Salario" DataSetColumn="Salario" />
+              <Mapping SourceColumn="Beneficios" DataSetColumn="Beneficios" />
+              <Mapping SourceColumn="Le_gustaria_cambiar_de_trabajo" DataSetColumn="Le_gustaria_cambiar_de_trabajo" />
+              <Mapping SourceColumn="Comentario_sobre_el_CFP" DataSetColumn="Comentario_sobre_el_CFP" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="CFPDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="CFPDataSet" msprop:Generator_DataSetName="CFPDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Alumnos" msprop:Generator_RowEvHandlerName="AlumnosRowChangeEventHandler" msprop:Generator_RowDeletedName="AlumnosRowDeleted" msprop:Generator_RowDeletingName="AlumnosRowDeleting" msprop:Generator_RowEvArgName="AlumnosRowChangeEvent" msprop:Generator_TablePropName="Alumnos" msprop:Generator_RowChangedName="AlumnosRowChanged" msprop:Generator_RowChangingName="AlumnosRowChanging" msprop:Generator_TableClassName="AlumnosDataTable" msprop:Generator_RowClassName="AlumnosRow" msprop:Generator_TableVarName="tableAlumnos" msprop:Generator_UserTableName="Alumnos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CUI" msprop:Generator_ColumnPropNameInRow="CUI" msprop:Generator_ColumnPropNameInTable="CUIColumn" msprop:Generator_ColumnVarNameInTable="columnCUI" msprop:Generator_UserColumnName="CUI" type="xs:decimal" />
+              <xs:element name="Nombre" msprop:Generator_ColumnPropNameInRow="Nombre" msprop:Generator_ColumnPropNameInTable="NombreColumn" msprop:Generator_ColumnVarNameInTable="columnNombre" msprop:Generator_UserColumnName="Nombre" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Edad" msprop:Generator_ColumnPropNameInRow="Edad" msprop:Generator_ColumnPropNameInTable="EdadColumn" msprop:Generator_ColumnVarNameInTable="columnEdad" msprop:Generator_UserColumnName="Edad" type="xs:int" minOccurs="0" />
+              <xs:element name="Genero" msprop:Generator_ColumnPropNameInRow="Genero" msprop:Generator_ColumnPropNameInTable="GeneroColumn" msprop:Generator_ColumnVarNameInTable="columnGenero" msprop:Generator_UserColumnName="Genero" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Telefono" msprop:Generator_ColumnPropNameInRow="Telefono" msprop:Generator_ColumnPropNameInTable="TelefonoColumn" msprop:Generator_ColumnVarNameInTable="columnTelefono" msprop:Generator_UserColumnName="Telefono" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Telefono_familiar" msprop:Generator_ColumnPropNameInRow="Telefono_familiar" msprop:Generator_ColumnPropNameInTable="Telefono_familiarColumn" msprop:Generator_ColumnVarNameInTable="columnTelefono_familiar" msprop:Generator_UserColumnName="Telefono_familiar" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NIT" msprop:Generator_ColumnPropNameInRow="NIT" msprop:Generator_ColumnPropNameInTable="NITColumn" msprop:Generator_ColumnVarNameInTable="columnNIT" msprop:Generator_UserColumnName="NIT" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Correo" msprop:Generator_ColumnPropNameInRow="Correo" msprop:Generator_ColumnPropNameInTable="CorreoColumn" msprop:Generator_ColumnVarNameInTable="columnCorreo" msprop:Generator_UserColumnName="Correo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Direccion" msprop:Generator_ColumnPropNameInRow="Direccion" msprop:Generator_ColumnPropNameInTable="DireccionColumn" msprop:Generator_ColumnVarNameInTable="columnDireccion" msprop:Generator_UserColumnName="Direccion" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Curso" msprop:Generator_ColumnPropNameInRow="Curso" msprop:Generator_ColumnPropNameInTable="CursoColumn" msprop:Generator_ColumnVarNameInTable="columnCurso" msprop:Generator_UserColumnName="Curso" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Taller" msprop:Generator_ColumnPropNameInRow="Taller" msprop:Generator_ColumnPropNameInTable="TallerColumn" msprop:Generator_ColumnVarNameInTable="columnTaller" msprop:Generator_UserColumnName="Taller" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Jornada" msprop:Generator_ColumnPropNameInRow="Jornada" msprop:Generator_ColumnPropNameInTable="JornadaColumn" msprop:Generator_ColumnVarNameInTable="columnJornada" msprop:Generator_UserColumnName="Jornada" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Estudia_ademas_de_estar_en_el_CFP" msprop:Generator_ColumnPropNameInRow="Estudia_ademas_de_estar_en_el_CFP" msprop:Generator_ColumnPropNameInTable="Estudia_ademas_de_estar_en_el_CFPColumn" msprop:Generator_ColumnVarNameInTable="columnEstudia_ademas_de_estar_en_el_CFP" msprop:Generator_UserColumnName="Estudia_ademas_de_estar_en_el_CFP" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Nivel_de_estudio" msprop:Generator_ColumnPropNameInRow="Nivel_de_estudio" msprop:Generator_ColumnPropNameInTable="Nivel_de_estudioColumn" msprop:Generator_ColumnVarNameInTable="columnNivel_de_estudio" msprop:Generator_UserColumnName="Nivel_de_estudio" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Porque_decidio_escoger_una_carrera_tecnica" msprop:Generator_ColumnPropNameInRow="Porque_decidio_escoger_una_carrera_tecnica" msprop:Generator_ColumnPropNameInTable="Porque_decidio_escoger_una_carrera_tecnicaColumn" msprop:Generator_ColumnVarNameInTable="columnPorque_decidio_escoger_una_carrera_tecnica" msprop:Generator_UserColumnName="Porque_decidio_escoger_una_carrera_tecnica" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Continuara_estudios_formales" msprop:Generator_ColumnPropNameInRow="Continuara_estudios_formales" msprop:Generator_ColumnPropNameInTable="Continuara_estudios_formalesColumn" msprop:Generator_ColumnVarNameInTable="columnContinuara_estudios_formales" msprop:Generator_UserColumnName="Continuara_estudios_formales" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Dificultades_para_estudios_formales" msprop:Generator_ColumnPropNameInRow="Dificultades_para_estudios_formales" msprop:Generator_ColumnPropNameInTable="Dificultades_para_estudios_formalesColumn" msprop:Generator_ColumnVarNameInTable="columnDificultades_para_estudios_formales" msprop:Generator_UserColumnName="Dificultades_para_estudios_formales" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Vehiculos_que_sabe_conducir" msprop:Generator_ColumnPropNameInRow="Vehiculos_que_sabe_conducir" msprop:Generator_ColumnPropNameInTable="Vehiculos_que_sabe_conducirColumn" msprop:Generator_ColumnVarNameInTable="columnVehiculos_que_sabe_conducir" msprop:Generator_UserColumnName="Vehiculos_que_sabe_conducir" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="60" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Idiomas" msprop:Generator_ColumnPropNameInRow="Idiomas" msprop:Generator_ColumnPropNameInTable="IdiomasColumn" msprop:Generator_ColumnVarNameInTable="columnIdiomas" msprop:Generator_UserColumnName="Idiomas" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="60" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Con_quien_vive" msprop:Generator_ColumnPropNameInRow="Con_quien_vive" msprop:Generator_ColumnPropNameInTable="Con_quien_viveColumn" msprop:Generator_ColumnVarNameInTable="columnCon_quien_vive" msprop:Generator_UserColumnName="Con_quien_vive" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="60" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Personas_que_dependen_de_el_o_ella" msprop:Generator_ColumnPropNameInRow="Personas_que_dependen_de_el_o_ella" msprop:Generator_ColumnPropNameInTable="Personas_que_dependen_de_el_o_ellaColumn" msprop:Generator_ColumnVarNameInTable="columnPersonas_que_dependen_de_el_o_ella" msprop:Generator_UserColumnName="Personas_que_dependen_de_el_o_ella" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Vivienda" msprop:Generator_ColumnPropNameInRow="Vivienda" msprop:Generator_ColumnPropNameInTable="ViviendaColumn" msprop:Generator_ColumnVarNameInTable="columnVivienda" msprop:Generator_UserColumnName="Vivienda" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="59" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Vehiculos_propios" msprop:Generator_ColumnPropNameInRow="Vehiculos_propios" msprop:Generator_ColumnPropNameInTable="Vehiculos_propiosColumn" msprop:Generator_ColumnVarNameInTable="columnVehiculos_propios" msprop:Generator_UserColumnName="Vehiculos_propios" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="60" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Licencia_de_conducir" msprop:Generator_ColumnPropNameInRow="Licencia_de_conducir" msprop:Generator_ColumnPropNameInTable="Licencia_de_conducirColumn" msprop:Generator_ColumnVarNameInTable="columnLicencia_de_conducir" msprop:Generator_UserColumnName="Licencia_de_conducir" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="59" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Trabaja" msprop:Generator_ColumnPropNameInRow="Trabaja" msprop:Generator_ColumnPropNameInTable="TrabajaColumn" msprop:Generator_ColumnVarNameInTable="columnTrabaja" msprop:Generator_UserColumnName="Trabaja" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Trabajo" msprop:Generator_ColumnPropNameInRow="Trabajo" msprop:Generator_ColumnPropNameInTable="TrabajoColumn" msprop:Generator_ColumnVarNameInTable="columnTrabajo" msprop:Generator_UserColumnName="Trabajo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Salario" msprop:Generator_ColumnPropNameInRow="Salario" msprop:Generator_ColumnPropNameInTable="SalarioColumn" msprop:Generator_ColumnVarNameInTable="columnSalario" msprop:Generator_UserColumnName="Salario" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="40" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Beneficios" msprop:Generator_ColumnPropNameInRow="Beneficios" msprop:Generator_ColumnPropNameInTable="BeneficiosColumn" msprop:Generator_ColumnVarNameInTable="columnBeneficios" msprop:Generator_UserColumnName="Beneficios" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="40" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Le_gustaria_cambiar_de_trabajo" msprop:Generator_ColumnPropNameInRow="Le_gustaria_cambiar_de_trabajo" msprop:Generator_ColumnPropNameInTable="Le_gustaria_cambiar_de_trabajoColumn" msprop:Generator_ColumnVarNameInTable="columnLe_gustaria_cambiar_de_trabajo" msprop:Generator_UserColumnName="Le_gustaria_cambiar_de_trabajo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Comentario_sobre_el_CFP" msprop:Generator_ColumnPropNameInRow="Comentario_sobre_el_CFP" msprop:Generator_ColumnPropNameInTable="Comentario_sobre_el_CFPColumn" msprop:Generator_ColumnVarNameInTable="columnComentario_sobre_el_CFP" msprop:Generator_UserColumnName="Comentario_sobre_el_CFP" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Alumnos" />
+      <xs:field xpath="mstns:CUI" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
